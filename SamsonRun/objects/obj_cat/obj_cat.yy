@@ -13,8 +13,8 @@
   "name":"obj_cat",
   "overriddenProperties":[],
   "parent":{
-    "name":"object",
-    "path":"folders/object.yy",
+    "name":"player",
+    "path":"folders/player.yy",
   },
   "parentObjectId":null,
   "persistent":true,
