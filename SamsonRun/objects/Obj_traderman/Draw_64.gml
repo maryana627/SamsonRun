@@ -1,35 +1,31 @@
 // This is a Draw GUI event, so its coordinates are screen coordinates.
 if (shop_open)
 {
-	draw_set_colour(c_olive)
-	draw_rectangle(80, 60, 420, 300, false)
+	draw_sprite(Spr_shop_bg ,0, 320, 0)
 	
-	draw_set_colour(c_white)
-	draw_text(110, 80, "магазин котости")
+// 1 товар
 	
-	draw_set_colour(c_gray)
-	draw_rectangle(100, 140, 400, 190,false)
+	draw_sprite(Spr_hp_shop, 0, 320, 0)
+
 	
-	draw_set_colour(c_white)
-	draw_text (115, 155, "еда - 5 котонетов")
+	draw_set_colour(c_black)
+	draw_text (390, 380, "еда - 5 котонетов")
 	
 	// 2 товар
 	if (!global.part_bought){
-		draw_set_colour(c_white)
-		draw_rectangle(100, 210, 400, 260,false)
-		draw_set_colour(c_white)
-		draw_text(115, 225, "запчасть - 10 котонетов")
+		draw_sprite(Spr_part_shop, 0, 320, 0)
+		draw_set_colour(c_black)
+		draw_text(390, 230, "запчасть - 10 котонетов")
 		}
 		
 		
 			
 		
 		// 3 товар
-		draw_set_colour(c_grey)
-		draw_rectangle(100, 280, 400, 330, false)
+		draw_sprite(Spr_ammo_shop, 0, 320, 0)
 		
-		draw_set_colour(c_white)
-	draw_text (115, 295, " 3 патрона - " +  string(ammo_price) + "монет"
+		draw_set_colour(c_black)
+	draw_text (390, 550, " 3 патрона - " +  string(ammo_price) + " котонетов"
 	)
 
 	draw_set_colour(c_white)

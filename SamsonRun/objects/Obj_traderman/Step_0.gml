@@ -34,7 +34,7 @@ if (shop_open == true && instance_exists(player))
 	
 	if (device_mouse_check_button_pressed(0,mb_left))
 	{
-		if (mx > 100 && mx < 400 && my > 140 && my < 190)
+		if (mx > 349 && mx < 732 && my > 349 && my < 452)
 		{
 			if (player.coins >= life_price)
 			{
@@ -43,7 +43,7 @@ if (shop_open == true && instance_exists(player))
 			}
 		}
 		
-		if (mx > 100 && mx < 400 && my > 210 && my < 260)
+		if (mx > 343 && mx < 733 && my > 190 && my < 294)
 		{
 			if (player.coins >= part_price && !global.part_bought)
 			{
@@ -56,12 +56,12 @@ if (shop_open == true && instance_exists(player))
 		
 		
 		
-		if (mx > 100 && mx < 400 && my >280 && my < 330)
+		if (mx > 344 && mx < 732 && my > 510 && my < 622)
 		{
 		if (player.coins >= ammo_price)
 		{
 			player.coins -= ammo_price
-			player.ammo += 1
+			player.ammo += 3
 			
 		   }
 		}

@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"SamsonRun",
-    "path":"SamsonRun.yyp",
+    "name":"trader man",
+    "path":"folders/trader man.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
