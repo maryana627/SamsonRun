@@ -99,6 +99,7 @@
     {"id":{"name":"Spr_settings","path":"sprites/Spr_settings/Spr_settings.yy",},},
     {"id":{"name":"Spr_shop_bg","path":"sprites/Spr_shop_bg/Spr_shop_bg.yy",},},
     {"id":{"name":"spr_trap","path":"sprites/spr_trap/spr_trap.yy",},},
+    {"id":{"name":"spr_victory","path":"sprites/spr_victory/spr_victory.yy",},},
     {"id":{"name":"Sprite21","path":"sprites/Sprite21/Sprite21.yy",},},
     {"id":{"name":"Sprite36","path":"sprites/Sprite36/Sprite36.yy",},},
     {"id":{"name":"Sprite37","path":"sprites/Sprite37/Sprite37.yy",},},
